@@ -25,5 +25,5 @@ Welcome to my wiki!
 ### 1. Expression Data
 [[1.1 Intro to Expression Data]]  
 [[1.2 Data Cleaning and Normalization]]  
-[[1.3 Choosing and Preparing a Dataset]]  
+[[1.3 Choosing and Preparing a Dataset from GEO]]  
 [[1.4 Choosing a Normalization Method for RNASeq Data]]
