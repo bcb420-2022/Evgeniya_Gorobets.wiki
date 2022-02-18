@@ -17,4 +17,5 @@ Welcome to my wiki!
 [[1.4 Choosing a Normalization Method for RNASeq Data]]  
 [[1.5 Cleaning and Normalizing my GEO Dataset]]  
 [[1.6 Data Exploration and Identifier Mapping]]  
+[[1.7 Amendment to Assignment 1]]  
 ### 2. Differential Expression Analysis
