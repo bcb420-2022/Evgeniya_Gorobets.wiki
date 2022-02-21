@@ -2,7 +2,7 @@ Welcome to my wiki!
 
 ## Upcoming Tasks and Assignments
 1. Quickly work through Unit 0.1
-2. Watch week 6 lectures
+2. Complete reading week homework -- find an annotation source
     
 ## Table of Contents
 
@@ -19,3 +19,5 @@ Welcome to my wiki!
 [[1.6 Data Exploration and Identifier Mapping]]  
 [[1.7 Amendment to Assignment 1]]  
 ### 2. Differential Expression Analysis
+[[2.1 Differential Gene Expression Analysis]]  
+[[2.2 Finding an Annotation Dataset for Human Genes]]  
