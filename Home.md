@@ -2,7 +2,9 @@ Welcome to my wiki!
 
 ## Upcoming Tasks and Assignments
 1. Quickly work through Unit 0.1
-2. Complete reading week homework -- find an annotation source
+2. Listen to week 8 lectures and take notes.
+3. complete g profile homework.
+4. read through assignment 2.
     
 ## Table of Contents
 
@@ -21,3 +23,4 @@ Welcome to my wiki!
 ### 2. Differential Expression Analysis
 [[2.1 Differential Gene Expression Analysis]]  
 [[2.2 Finding an Annotation Dataset for Human Genes]]  
+[[2.3 Annotations and ORA]]  
