@@ -2,8 +2,12 @@ Welcome to my wiki!
 
 ## Upcoming Tasks and Assignments
 1. Quickly work through Unit 0.1
-2. complete g profile homework.
-3. read through assignment 2.
+2. Watch Week 10 lecture (GSEA)
+3. Complete GSEA hw (due Match 22)
+4. Watch Week 11 lectures
+5. Read through Assignment 3
+6. Read through additional papers
+7. Follow up with Prof. Isserlin on compilation errors
     
 ## Table of Contents
 
@@ -24,3 +28,8 @@ Welcome to my wiki!
 [[2.2 Finding an Annotation Dataset for Human Genes]]  
 [[2.3 Rmarkdown Tips; Annotation Datasets; Pathway Analysis]]  
 [[2.4 g:Profiler]]  
+[[2.5 Identifying Differentially Expressed Genes in my GEO Dataset]]  
+[[2.6 Over Representation Analysis (ORA) on my GEO Dataset]]  
+[[2.7 Assignment 2 Report]]  
+### 3. ?
+[[3.1 GSEA?]]
