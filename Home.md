@@ -7,7 +7,6 @@ Welcome to my wiki!
 4. Watch Week 11 lectures
 5. Read through Assignment 3
 6. Read through additional papers
-7. Follow up with Prof. Isserlin on compilation errors
     
 ## Table of Contents
 
